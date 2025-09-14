@@ -1,16 +1,7 @@
 package exercice4;
 
-import java.util.ArrayList;
-import java.util.List;
-import java.util.Random;
-
-import static java.lang.Math.random;
 
 public class CreditCardProcessor implements PaymentProcessor, SecurityValidation {
-
-    Random random = new Random();
-
-    private List<String> users = new ArrayList<>();
 
     @Override
     public boolean processPayment(double amount) {
@@ -29,10 +20,8 @@ public class CreditCardProcessor implements PaymentProcessor, SecurityValidation
 
     @Override
     public boolean validateUser(String userId) {
-        if(users.contains(userId)){
-            securityLog("Validating credit card user: " + userId);
-        };
-        return false;
+        securityLog("Validating credit card user: " + userId);
+        return userId.startsWith("CC");
     }
 
     @Override
