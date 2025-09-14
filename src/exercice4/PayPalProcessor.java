@@ -7,7 +7,7 @@ public class PayPalProcessor implements PaymentProcessor, SecurityValidation {
             logTransaction("Paypal payment flagged as fraud.");
             return false;
         }
-        logTransaction("Paypal payment of $" + amount + "processed");
+        logTransaction("Paypal payment of $" + amount + " processed");
         return true;
     }
 

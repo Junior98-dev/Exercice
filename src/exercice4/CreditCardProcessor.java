@@ -9,13 +9,13 @@ public class CreditCardProcessor implements PaymentProcessor, SecurityValidation
             logTransaction("Credit Card payment flagged as fraud");
             return false;
         }
-        logTransaction("credit card payment of $" + amount + "processed");
+        logTransaction("credit card payment of $" + amount + " processed");
         return true;
     }
 
     @Override
     public void refund(String transactionID) {
-        System.out.println("Refund Transaction: " + transactionID);
+        System.out.println("Credit card refund issued for transaction " + transactionID);
     }
 
     @Override

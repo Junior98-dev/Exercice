@@ -11,7 +11,7 @@ public class CryptoProcessor implements PaymentProcessor, SecurityValidation {
             logTransaction("Crypto payment flagged as fraud.");
             return false;
         }
-        logTransaction("Crypto payment of $" + amount + "processed");
+        logTransaction("Crypto payment of $" + amount + " processed");
         return true;
     }
 
